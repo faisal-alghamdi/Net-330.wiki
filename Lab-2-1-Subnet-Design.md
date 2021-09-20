@@ -3,24 +3,24 @@
 
 ![image](https://user-images.githubusercontent.com/60196040/133910111-82af6e70-6857-48b6-83bc-56cc8d934261.png)
 
-`Assign FacStaff PC's IP's from VLAN 100 (make sure netmask and gateway are correct)`
+> Assign FacStaff PC's IP's from VLAN 100 ( I have to be make sure netmask and gateway are correct)`
 
-`Assign Student PC's IP's from VLAN 110`
+> Assign Student PC's IP's from VLAN 110`
 
-`Assign Lab PC's appropriate IP's`
+> Assign Lab PC's appropriate IP's`
 
 
 ![image](https://user-images.githubusercontent.com/60196040/132726590-6fb4ade6-5c2b-4f42-af88-6e8fd77c13f0.png)
 
 Frist use copper cable to connect all device together
 
-`All edge switches assigned VLAN 100 (FacStaff) on ports 4-12`
+> All edge switches assigned VLAN 100 (FacStaff) on ports 4-12
  
-`All edge switches assigned VLAN 110 (Student) on ports 13-20`
+> All edge switches assigned VLAN 110 (Student) on ports 13-20
 
-`East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24`
+> East-Edge-02 assigned VLAN 130 (Lab1) on ports 21-24
 
-`West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24`
+> West-Edge-02 assigned VLAN 140 (Lab2) on ports 21-24
  
 ![image](https://user-images.githubusercontent.com/60196040/133016045-5fe4a06d-500f-477a-8675-120e4eb59722.png)
 
