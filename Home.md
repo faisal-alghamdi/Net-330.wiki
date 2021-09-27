@@ -17,6 +17,8 @@ Welcome to the Net-330 wiki!
 
 * [[ Lab 3-2 - Lab Prep in progress ]]
 
+* [[ Lab 5-3 NAT LAB 3- Champlain Example Lab ]]
+
 
 > Week 4 DNS
 
