@@ -8,3 +8,9 @@
 `The Network map`
 
 ![image](https://user-images.githubusercontent.com/60196040/134842218-a363784f-307b-4692-ab81-da743bc5deac.png)
+
+
+to set vlan port 
+
+`interface vlan 100`
+`ip address 10.10.12.1 255.255.254.0`
