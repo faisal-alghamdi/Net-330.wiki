@@ -66,6 +66,9 @@ Set vlan interface port for
 
 `Switch(config-if)#ip helper-address 10.10.17.2`
 
+![image](https://user-images.githubusercontent.com/60196040/134938298-da29dc42-32d5-4cf6-82dd-7302fb519429.png)
+
+
 
 
 
