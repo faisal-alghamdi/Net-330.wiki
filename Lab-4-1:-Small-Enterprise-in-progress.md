@@ -27,3 +27,12 @@ Set vlan interface port for
 
 `Switch(config-if)#ip address 10.10.14.1 255.255.254.0`
 
+
+
+
+
+# IP helper-address ( On Hospital Router)
+
+`Switch(config)#interface vlan 1`
+
+`Switch(config-if)#ip helper-address 10.10.17.2`
