@@ -25,7 +25,7 @@ Welcome to the Net-330 wiki!
 * [[ Lab 4-1: Small Enterprise in progress ]]
 
 
-> Week 5 NAT 
+# Week 5 NAT 
 > Network address translation (NAT) is a method of mapping an IP address space into another by modifying network address information in the IP header of packets while they are in transit across a traffic routing device.
 
 * [[ Lab 5-1 NAT Configuration - Static NAT ]]
