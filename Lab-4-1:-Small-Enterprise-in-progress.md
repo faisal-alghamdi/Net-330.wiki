@@ -31,8 +31,42 @@ Set vlan interface port for
 
 
 
-# IP helper-address ( On Hospital Router)
+> IP helper-address ( On Hospital Router CLI)
+
 
 `Switch(config)#interface vlan 1`
 
+
 `Switch(config-if)#ip helper-address 10.10.17.2`
+
+
+
+`Switch(config)#interface vlan 130`
+
+`Switch(config-if)#ip helper-address 10.10.17.2`
+
+
+
+`Switch(config)#interface vlan 110`
+
+
+`Switch(config-if)#ip helper-address 10.10.17.2`
+
+
+
+`Switch(config)#interface vlan 100`
+
+
+`Switch(config-if)#ip helper-address 10.10.17.2`
+
+
+
+`Switch(config)#interface vlan 140`
+
+
+`Switch(config-if)#ip helper-address 10.10.17.2`
+
+
+
+
+
