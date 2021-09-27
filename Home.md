@@ -6,8 +6,25 @@ Welcome to the Net-330 wiki!
 
 * [[ Lab 2-1 Subnet Design ]]
 
-> Week Tow 
+> Week 2
 
 * [[ DHCP Security ]]
+
+
+> Week 3 
+
+* [[ Lab 3-1 DHCP Capture in progress]]
+
+* [[ Lab 3-2 - Lab Prep in progress ]]
+
+
+> Week 4
+
+* [[ Lab 4-1: Small Enterprise in progress ]]
+
+
+> Week  
+
+* [[ ]]
 
 
