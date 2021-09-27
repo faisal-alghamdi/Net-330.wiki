@@ -10,7 +10,10 @@
 ![image](https://user-images.githubusercontent.com/60196040/134842218-a363784f-307b-4692-ab81-da743bc5deac.png)
 
 
-Set vlan interface port 
+Set vlan interface port for
+
+![image](https://user-images.githubusercontent.com/60196040/134936246-edef46c1-58fd-4ab4-9691-4d728be9a350.png)
+
 
 `interface vlan 100`
 
