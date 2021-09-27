@@ -15,7 +15,12 @@ Set vlan interface port for
 ![image](https://user-images.githubusercontent.com/60196040/134936246-edef46c1-58fd-4ab4-9691-4d728be9a350.png)
 
 
-`interface vlan 100`
+`Switch(config-if)#interface vlan 100`
 
-`ip address 10.10.12.1 255.255.254.0`
+`Switch(config-if)#ip address 10.10.12.1 255.255.254.0`
+
+
+
+`Switch(config-if)#ip address 10.10.14.1 255.255.254.0`
+`Switch(config-if)#ip address 10.10.14.1 255.255.254.0`
 
