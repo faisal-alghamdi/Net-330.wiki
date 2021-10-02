@@ -4,6 +4,8 @@ Welcome to the Net-330 wiki!
 
 > Week one Subnetting 
 
+* [[Lab 1-2: Packet Tracer Review]]
+
 * [[ Lab 2-1 Subnet Design ]]
 
 > Week 2
