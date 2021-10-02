@@ -2,24 +2,22 @@ Welcome to the Net-330 wiki!
 
 * [[ VLSM TABLE ]]
 
-> Week one Subnetting 
+> week 1 
 
 * [[Lab 1-2: Packet Tracer Review]]
 
+> Week 2 Subnetting 
+
+
 * [[ Lab 2-1 Subnet Design ]]
 
-> Week 2
+> Week 3 DHCP
 
 * [[ DHCP Security ]]
-
-
-> Week 3 DHCP
 
 * [[ Lab 3-1 DHCP Capture in progress]]
 
 * [[ Lab 3-2 - Lab Prep in progress ]]
-
-
 
 
 > Week 4 DNS
