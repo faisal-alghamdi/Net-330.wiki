@@ -2,7 +2,7 @@ Welcome to the Net-330 wiki!
 
 * [[ VLSM TABLE ]]
 
-> week 1 
+> week 1 Packet Tracer Review
 
 * [[Lab 1-2: Packet Tracer Review]]
 
