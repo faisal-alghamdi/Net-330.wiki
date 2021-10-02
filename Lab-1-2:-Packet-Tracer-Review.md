@@ -25,6 +25,19 @@
 ![image](https://user-images.githubusercontent.com/60196040/135732942-10409eab-47b0-4cc7-97c0-50e3c94a143a.png)
 
 
+* 4-I Configure appropriate IP on the laptop and server 
+
+> Laptop
+
+![image](https://user-images.githubusercontent.com/60196040/135733099-814eee5a-0fad-457c-a859-7aa50c1d6efc.png)
+
+> Server
+
+![image](https://user-images.githubusercontent.com/60196040/135733116-b984b877-49ac-4a33-8e47-263e979480f9.png)
+
+
+
+
 
 
 
