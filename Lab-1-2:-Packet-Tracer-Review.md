@@ -49,8 +49,11 @@ This is the `HTTP packets details`
 ![image](https://user-images.githubusercontent.com/60196040/135733292-038728b9-9282-4093-b56e-886ee24ee427.png)
 
 
+* 6- I Saved The Router config.
 
+> From Router: Config Tab: Save NVRAM and now all the configuration will save
 
+![image](https://user-images.githubusercontent.com/60196040/135733482-5b9ef90f-1040-4d0a-b387-6c00204e349e.png)
 
 
 
