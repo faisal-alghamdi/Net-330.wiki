@@ -36,6 +36,17 @@
 ![image](https://user-images.githubusercontent.com/60196040/135733116-b984b877-49ac-4a33-8e47-263e979480f9.png)
 
 
+* 5- I Analysis the Traffic in Packet Tracer.
+ 
+> Go into `Simulation Mode`
+
+> From Laptop i open up `The web Browser` and enter the IP address of `server`
+
+> I see the TCP Handshake and the HTTP Request
+
+This is the `HTTP packets details`
+
+![image](https://user-images.githubusercontent.com/60196040/135733292-038728b9-9282-4093-b56e-886ee24ee427.png)
 
 
 
