@@ -15,7 +15,6 @@ Welcome to the Net-330 wiki!
 
 * [[ DHCP Security ]]
 
-* [[ Lab 3-1 DHCP Capture in progress]]
 
 * [[ Lab 3-2 - Lab Prep in progress ]]
 
