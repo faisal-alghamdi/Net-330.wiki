@@ -18,6 +18,7 @@ Welcome to the Net-330 wiki!
 
 * [[ Lab 3-2 - Lab Prep in progress ]]
 
+* [[Lab 3.3 DHCP server ]]
 
 # Week 4 DNS
 
