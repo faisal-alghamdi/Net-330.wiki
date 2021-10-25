@@ -30,5 +30,4 @@ Welcome to the Net-330 wiki!
 
 * [[ Lab 5-2 NAT Configuration - PAT ]]
 
-* [[ Lab 5-3 NAT LAB 3- Champlain Example Lab ]]
 
