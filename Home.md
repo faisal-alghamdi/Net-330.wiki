@@ -33,7 +33,7 @@ Welcome to the Net-330 wiki!
 
 # Week 7 
 
-* [[8-1 Build-a-Network: Challenge 1]]
+* [[LAB 7-1]]
 
 # Week 8 BGP
 
