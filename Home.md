@@ -33,3 +33,8 @@ Welcome to the Net-330 wiki!
 
 * [[ 8-1 ]]
 
+# Week 8 BGP
+
+* [[8-1 Build-a-Network: Challenge 1]
+
+* [[8-2 Build a Network Challenge 2- BGP]]
