@@ -8,5 +8,7 @@ after seting the ip address
 
 
 I `Set default route 0.0.0.0 0.0.0.0 to 192.168.2.1` 
+
 I `default-information originate` in OSPF config to send default route to other routers in the area
+
 I `redistribute ospf 1` in BGP config to advertise all of the Foster 202 Co routes
