@@ -31,9 +31,9 @@ Welcome to the Net-330 wiki!
 * [[ Lab 5-2 NAT Configuration - PAT ]]
 
 
-# Week 7 
+# Week 7 OSPF
 
-* [[LAB 7-1]]
+* [[LAB 7-1 OSPF]]
 
 # Week 8 BGP
 
