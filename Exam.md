@@ -367,4 +367,16 @@ URL contains “/admin.php”
 
 > Network Zoning Goals
 
+• Place all data center servers behind hardware firewall
+• Simplify rulesets as much as possible:
+
+1-Administrative access
+2- Services
+3-User access
+
+• Quicker troubleshooting and incident response
+• Improve intrusion prevention and monitoring
+• Defense-in-depth
+
+
 [network ZONING ](https://champlain.instructure.com/courses/1706964/files/208389935?module_item_id=84469745)
