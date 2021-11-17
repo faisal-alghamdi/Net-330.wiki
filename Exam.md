@@ -39,11 +39,32 @@ forwarding power, in the enterprise;
 
 • AKA – the network backbone
 
-* Border Layer
-* Devices used at the Different Layers
-* Interior Routing with OSPF
+> Border Layer
 
-# Routing vs Forwarding
+• Simply – the network devices that connect an enterprise network to the 
+Internet
+
+• Routers, border firewall, border load balancers, border IPS and other security 
+devices
+> Devices used at the Different Layers
+
+![image](https://user-images.githubusercontent.com/60196040/142223893-f3642de1-469e-4e2e-ab35-7924a3db4c58.png)
+
+
+# Interior Routing with OSPF
+
+> Routing vs Forwarding
+
+• Routing = building maps 
+and giving directions
+
+• Forwarding = moving 
+packets between 
+interfaces according to 
+the “directions”
+
+
+
 * IP Routing - Longest Match
 * IP Forwarding
 * Routing Tables and Forwarding Tables
