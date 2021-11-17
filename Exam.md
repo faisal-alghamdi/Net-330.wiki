@@ -72,9 +72,11 @@ the “directions”
 * Dynamic IGP Types
 * OSPF Basics
 * OSPF Area
-* Exterior Routing with BGP
 
-# Autonomous System
+
+# Exterior Routing with BGP
+
+ Autonomous System
 * AS Numbers
 * BGP General Operation
 * BGP Peering
@@ -87,9 +89,11 @@ the “directions”
 * Why use NAT
 * IP Masquerading
 * Types of NAT
-* Zoning
 
-# Reasons to Segment
+
+# Zoning
+
+> Reasons to Segment
 * Least Privilege for Network Access Risk Matrix
 * Router ACLs as Defense
 * Layer 4 Firewalls
