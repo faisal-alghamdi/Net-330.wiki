@@ -12,8 +12,33 @@ switching services.
 client nodes, such as workstations to the network.
 
 
-* Distribution Layer
-* Core Layer
+> Distribution Layer
+
+• The distribution layer is the smart layer in the three-layer model.
+
+• Routing, filtering (firewalling), and QoS policies are managed at the 
+distribution layer. 
+
+• Distribution layer devices also often manage individual branch-office WAN 
+connections. 
+
+• Typically handled by Multi-Layer switches (aka – switches that route)
+
+
+> Core Layer
+
+• The core network provides high-speed, highly-redundant forwarding 
+services to move packets between distribution-layer devices in different 
+regions of the network.
+
+• Core switches and routers are usually the most powerful, in terms of raw 
+forwarding power, in the enterprise;
+
+• Core network devices manage the highest-speed connections, such as 10, 
+40, or 100 gbps.
+
+• AKA – the network backbone
+
 * Border Layer
 * Devices used at the Different Layers
 * Interior Routing with OSPF
