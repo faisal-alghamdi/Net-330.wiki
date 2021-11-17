@@ -167,7 +167,17 @@ complex networks
 
 # Exterior Routing with BGP
 
- Autonomous System
+* Autonomous System
+
+• An autonomous system (AS) is:
+
+1 A collection of connected Internet Protocol (IP) routing prefixes
+
+2 under the control of a single administrative entity (e.g. company, 
+university, ISP)
+
+3 that presents a common, clearly defined routing policy to the Internet.
+
 * AS Numbers
 * BGP General Operation
 * BGP Peering
