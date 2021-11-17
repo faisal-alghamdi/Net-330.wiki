@@ -167,7 +167,7 @@ complex networks
 
 # Exterior Routing with BGP
 
-* Autonomous System
+> Autonomous System
 
 • An autonomous system (AS) is:
 
@@ -178,10 +178,63 @@ university, ISP)
 
 3 that presents a common, clearly defined routing policy to the Internet.
 
-* AS Numbers
-* BGP General Operation
-* BGP Peering
+> AS Numbers
+
+• A unique ASN is allocated to each AS for use in BGP routing.
+
+• AS numbers are important because the ASN uniquely identifies each (aggregated) network on the Internet.
+
+• IANA handles AS number assignments
+
+• Until 2007, AS numbers were defined as 16-bit integers, which allowed for a maximum of 65536 assignments
+
+• Now, registries can hand out 32 bit AS numbers (over 4 billion)
+
+![image](https://user-images.githubusercontent.com/60196040/142232323-130e2ba1-b241-482e-b961-36473c4fab57.png)
+
+
+> BGP General Operation
+
+• BGP neighbors, called peers, are established by manual 
+configuration between routers
+
+• Creates a TCP session on port 179. 
+
+• A BGP speaker sends 19-byte keep-alive messages every 60 seconds 
+to maintain the connection.
+
+• Among routing protocols, BGP is unique in using TCP as its transport 
+protocol. 
+ 
+- Others are their own layer 4 protocols
+
+> BGP Peering
+
+• So, organizations must “peer” with their ISP(s) and other networks 
+with which they share an external link.
+
+• This allows for multi-homed networks (aka multiple connections to 
+the Internet).
+
+• Your AS will be advertised through your multiple peers – this 
+allows multiple paths to your IP networks from the Internet
+
+• Other routers pick the best “path” to your network
+
 * Path Vector Protocol vs. Distance Vector Protocol
+
+• Distance Vector Protocols
+1- Like RIP - use ”distance” as a route selection metric 
+2- Routing table includes how many hops/routers to a remote network
+3- Only knows IP of next router – not the full path to destination
+
+• Path Vector Protocols – Like BGP
+
+1- Routing table includes the “path” of AS numbers to get to remote 
+netwworks
+
+
+
 * BGP Best Path Algorithm
 * General Steps to Configure BGP
 
