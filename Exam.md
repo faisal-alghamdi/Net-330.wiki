@@ -67,6 +67,21 @@ the “directions”
 
 * IP Routing - Longest Match
 * IP Forwarding
+
+• Router decides which interface a packet is sent to
+
+• Forwarding table populated by routing process
+
+• Forwarding decisions:
+
+- destination address
+
+- class of service (fair queuing, precedence, others)
+
+- local requirements (packet filtering)
+
+• Forwarding is usually aided by special hardware
+
 * Routing Tables and Forwarding Tables
 * IGP vs EGP
 * Dynamic IGP Types
