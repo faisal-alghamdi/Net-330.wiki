@@ -58,15 +58,16 @@ devices
 • Routing = building maps 
 and giving directions
 
-• Forwarding = moving 
+ Forwarding = moving 
 packets between 
 interfaces according to 
 the “directions”
 
 
 
-* IP Routing - Longest Match
-* IP Forwarding
+> IP Routing - Longest Match
+
+> IP Forwarding
 
 • Router decides which interface a packet is sent to
 
@@ -82,11 +83,11 @@ the “directions”
 
 • Forwarding is usually aided by special hardware
 
-* Routing Tables and Forwarding Tables
-* IGP vs EGP
-* Dynamic IGP Types
-* OSPF Basics
-* OSPF Area
+> Routing Tables and Forwarding Tables
+> IGP vs EGP
+> Dynamic IGP Types
+> OSPF Basics
+> OSPF Area
 
 
 # Exterior Routing with BGP
