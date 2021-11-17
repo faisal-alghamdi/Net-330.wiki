@@ -95,7 +95,8 @@ the “directions”
 
  `EGP is used to refer to the process running between routers bordering directly connected ISP networks`
 
-* What Is an IGP?
+ `What Is an IGP?`
+
 • Interior Gateway Protocol
 
 • Within an Organization
@@ -105,9 +106,60 @@ the “directions”
 • Two widely used IGPs: OSPF / ISIS
 
 
+`What Is an EGP?`
+
+• Exterior Gateway Protocol
+
+• Used to convey routing information between Organizations
+
+• De-coupled from the IGP
+
+• Current widely-use EGP is BGP (Border Gateway Protocol)
+
+
+`Why Do We Need an EGP?`
+
+• Scaling to large network
+1 Hierarchy
+2 Limit scope of failure
+
+• Define Administrative Boundary
+
+• Policy
+
+1 Control reachability of prefixes
+2 Merge separate organisations
+3 Connect multiple IGPs
+
 
 > Dynamic IGP Types
+
+Distance Vector
+
+• Routers send out broadcasts/multicasts with their routing table
+
+• Other routers listen, and update their tables accordingly
+
+• Typically send tables every 30-60 seconds
+
+• Routing preference is based solely on Hops (how many routers between 
+networks)
+
+• Noisy (lot’s of broadcasts), slow to converge, does not scale to large or 
+complex networks
+
+• RIP v2 is common example
+
+
 > OSPF Basics
+
+• Does not use a transport protocol (UDP or TCP) \ It is its own layer 4 – IP Protocol  89
+
+• Uses “Area” to determine which routers listen/talk to each other
+
+• Can just be one, or many if you have a large network
+
+
 > OSPF Area
 
 
