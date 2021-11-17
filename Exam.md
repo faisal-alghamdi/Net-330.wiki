@@ -162,6 +162,8 @@ complex networks
 
 > OSPF Area
 
+• Area: Must be the same among all routers that need to share info within a particular instance
+
 
 # Exterior Routing with BGP
 
