@@ -84,7 +84,28 @@ the “directions”
 • Forwarding is usually aided by special hardware
 
 > Routing Tables and Forwarding Tables
+
+![image](https://user-images.githubusercontent.com/60196040/142227269-ee1e577e-5a31-487d-bff0-7d432e53a025.png)
+
 > IGP vs EGP
+
+* Routers use “routing protocols” to exchange routing information with each other
+
+ `IGP is used to refer to the process running on routers inside an organization’s network`
+
+ `EGP is used to refer to the process running between routers bordering directly connected ISP networks`
+
+* What Is an IGP?
+• Interior Gateway Protocol
+
+• Within an Organization
+
+• Carries information about internal infrastructure prefixes
+
+• Two widely used IGPs: OSPF / ISIS
+
+
+
 > Dynamic IGP Types
 > OSPF Basics
 > OSPF Area
