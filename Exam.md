@@ -259,7 +259,7 @@ optimal route on the router.
 
 
 
-# Network Address Translation
+# Network Address Translation [LINK](https://champlain.instructure.com/courses/1706964/files/203353149?module_item_id=83742719)
 > NAT Definition
 
 • NAT is a method of remapping one IP address space into 
@@ -295,9 +295,9 @@ exhaustion and free state table resources.
 
 * Dynamic NAT many-to-many IP mapping
 
-[NAT](https://champlain.instructure.com/courses/1706964/files/203353149?module_item_id=83742719)
 
-# Zoning
+
+# Zoning [LINK](https://champlain.instructure.com/courses/1706964/files/208389935?module_item_id=84469745)
 
 > Reasons to Segment
 
@@ -380,5 +380,3 @@ URL contains “/admin.php”
 • Improve intrusion prevention and monitoring
 • Defense-in-depth
 
-
-[network ZONING ](https://champlain.instructure.com/courses/1706964/files/208389935?module_item_id=84469745)
