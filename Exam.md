@@ -221,7 +221,7 @@ allows multiple paths to your IP networks from the Internet
 
 • Other routers pick the best “path” to your network
 
-* Path Vector Protocol vs. Distance Vector Protocol
+> Path Vector Protocol vs. Distance Vector Protocol
 
 • Distance Vector Protocols
 1- Like RIP - use ”distance” as a route selection metric 
@@ -235,8 +235,30 @@ netwworks
 
 
 
-* BGP Best Path Algorithm
-* General Steps to Configure BGP
+> BGP Best Path Algorithm
+
+• BGP Best Path Selection Algorithm is used to choose and install 
+the best routes into the router’s routing table. 
+
+• The full Internet BGP routing table includes over 400,000 routes
+ 
+• BGP router can receive numerous copies of those routes from 
+various providers
+
+• So, it has to compare the multiple routing tables and choose the 
+optimal route on the router.
+
+> General Steps to Configure BGP
+
+3 Steps
+1. Create BGP instance
+
+2. Identify peer neighbors by IP address
+
+3. Identify any networks that the router is responsible to advertise
+
+
+[BGP](https://champlain.instructure.com/courses/1706964/files/198947569?module_item_id=82734993)
 
 # Network Address Translation
 * NAT Definition
