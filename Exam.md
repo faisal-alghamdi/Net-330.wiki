@@ -261,17 +261,110 @@ optimal route on the router.
 [BGP](https://champlain.instructure.com/courses/1706964/files/198947569?module_item_id=82734993)
 
 # Network Address Translation
-* NAT Definition
-* Why use NAT
-* IP Masquerading
-* Types of NAT
+> NAT Definition
 
+• NAT is a method of remapping one IP address space into 
+another.
+
+> Why use NAT
+
+• We’ve run out of public IPv4 addresses to assign!
+
+• NAT can also provide some security!
+
+> IP Masquerading
+
+• In IP masquerading, the Private Source IP address that 
+is changed into a Public address as the "new" source 
+address of the outgoing IP packet.
+oThis enables communication through the router only when the 
+conversation originates inside the masqueraded network
+
+• Masquerading routers keep stateful translation tables of 
+each conversation to "remember" the original source 
+address when packets return during this conversation.
+
+• The translation tables are flushed after a defined period 
+unless new traffic refreshes their state to prevent port 
+exhaustion and free state table resources.
+
+> Types of NAT
+
+* Static NAT one-to-one IP mapping, port forwarding
+
+* Port Address Translation many-to-one IP mapping, IP Masquerading
+
+* Dynamic NAT many-to-many IP mapping
+
+[NAT](https://champlain.instructure.com/courses/1706964/files/203353149?module_item_id=83742719)
 
 # Zoning
 
 > Reasons to Segment
-* Least Privilege for Network Access Risk Matrix
-* Router ACLs as Defense
-* Layer 4 Firewalls
-* Layer 7 Firewalls
-* Network Zoning Goals
+
+• Reduce size of Broadcast Domains
+
+• Restrict unnecessary traffic crossing long distance and/or 
+slow links
+
+• Conserve Public IP addresses with an organized NAT 
+implementation
+
+• Security!
+
+> Least Privilege for Network Access Risk Matrix
+
+![image](https://user-images.githubusercontent.com/60196040/142235488-c201661f-a662-47db-a89a-e57826712348.png)
+
+
+
+> Router ACLs as Defense
+
+* Routers- devices that “route” traffic between different 
+networks (think Post Office)
+
+* Can create routing rule to control which networks can 
+communicate.
+
+* Can create Access Control Lists (ACLs) to drop certain types of 
+traffic
+
+1- Spoofed addresses
+2- Certain protocols
+
+> Layer 4 Firewalls
+
+• Device that controls traffic in and out of a network based 
+on ruleset
+
+• Rules based on Layer 3:
+
+1- IP Addresses of both internal and external computers
+• e.g. allow all external systems to 170.129 (Public).20.101
+• Allow 153.104.15.6 to 170.129 (Public).118.112
+• Allow 153.104.15.0/24 to 170.129 (Public).18.0/24
+• Deny Any to 170.129 (Public).15.0/24
+• And Layer 4 “Port Numbers”
+2- Such as Port 80 (HTTP), 443 (HTTPS), 3389 (RDP)
+• e.g. allow all external systems to 170.129 (Public).20.101 on port 80
+• Allow 153.104.15.6:3389 to 170.129 (Public).118.112:3389
+• Allow 153.104.15.0/24 to 170.129 (Public).18.0/24 on port 443
+• Deny Any to 170.129 (Public).15.0/24 on port 3389
+
+> Layer 7 Firewalls
+
+• Newer Firewalls
+• Can inspect entire packet – including the data
+
+• Can set rules on layers 3 and 4 plus:
+
+1-Info in the data such as URLs
+2-Particular applications, regardless of ports
+• Examples:
+1-Allow port 80 (HTTP) but block Facebook 
+2-Allow port 80 (HTTP) to 170.129 (Public).20.101 but block if 
+URL contains “/admin.php”
+
+> Network Zoning Goals
+
+[network ZONING ](https://champlain.instructure.com/courses/1706964/files/208389935?module_item_id=84469745)
