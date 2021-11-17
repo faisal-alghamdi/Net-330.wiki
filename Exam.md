@@ -1,4 +1,4 @@
-# Hierarchical Internetworking Model
+#  Hierarchical Internetworking Model [LINK](https://champlain.instructure.com/courses/1706964/files/198947563?module_item_id=82734919)
 
 > Access(Edge) Layer
 
@@ -51,7 +51,7 @@ devices
 ![image](https://user-images.githubusercontent.com/60196040/142223893-f3642de1-469e-4e2e-ab35-7924a3db4c58.png)
 
 
-# Interior Routing with OSPF
+# Interior Routing with OSPF [LINK](https://champlain.instructure.com/courses/1706964/files/198947557?module_item_id=82734975)
 
 > Routing vs Forwarding
 
@@ -165,7 +165,7 @@ complex networks
 • Area: Must be the same among all routers that need to share info within a particular instance
 
 
-# Exterior Routing with BGP
+# Exterior Routing with BGP [LINK](https://champlain.instructure.com/courses/1706964/files/198947569?module_item_id=82734993)
 
 > Autonomous System
 
@@ -258,7 +258,6 @@ optimal route on the router.
 3. Identify any networks that the router is responsible to advertise
 
 
-[BGP](https://champlain.instructure.com/courses/1706964/files/198947569?module_item_id=82734993)
 
 # Network Address Translation
 > NAT Definition
